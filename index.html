@@ -1,0 +1,1537 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="SMA AL-MANAR CIBARUSAH - Mewujudkan Generasi Berbudi Pekerti Luhur dan Berprestasi" />
+        <title>SMA AL-MANAR CIBARUSAH - Sekolah Menengah Atas Islam Terakreditasi</title>
+
+        <!-- Google Fonts: Plus Jakarta Sans -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+        <!-- Tailwind CSS CDN -->
+        <script src="https://cdn.tailwindcss.com"></script>
+
+        <!-- Tailwind Configuration -->
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        fontFamily: {
+                            sans: ['"Plus Jakarta Sans"', "sans-serif"],
+                        },
+                        colors: {
+                            primary: {
+                                DEFAULT: "#047857",
+                                dark: "#065F46",
+                                light: "#10B981",
+                            },
+                            secondary: {
+                                DEFAULT: "#10B981",
+                                light: "#D1FAE5",
+                            },
+                            accent: {
+                                DEFAULT: "#D97706",
+                                light: "#FEF3C7",
+                                hover: "#B45309",
+                            },
+                            neutral: {
+                                900: "#0F172A",
+                                800: "#1E293B",
+                                700: "#334155",
+                                600: "#475569",
+                                500: "#64748B",
+                                400: "#94A3B8",
+                                300: "#CBD5E1",
+                                200: "#E2E8F0",
+                                100: "#F1F5F9",
+                                50: "#F8FAFC",
+                            },
+                        },
+                        boxShadow: {
+                            subtle: "0 1px 2px rgba(0,0,0,0.05)",
+                            card: "0 4px 20px rgba(0,0,0,0.08), 0 1px 3px rgba(0,0,0,0.05)",
+                            elevated: "0 20px 40px rgba(0,0,0,0.1), 0 4px 10px rgba(0,0,0,0.05)",
+                            glow: "0 0 40px rgba(4, 120, 87, 0.15)",
+                            "glow-accent": "0 0 40px rgba(217, 119, 6, 0.2)",
+                        },
+                        backgroundImage: {
+                            "gradient-primary": "linear-gradient(135deg, #047857 0%, #059669 100%)",
+                            "gradient-soft": "linear-gradient(180deg, #F1F5F9 0%, #FFFFFF 100%)",
+                            "gradient-hero": "linear-gradient(180deg, rgba(15, 23, 42, 0.7) 0%, rgba(15, 23, 42, 0.4) 100%)",
+                            "gradient-cta": "linear-gradient(135deg, #D97706 0%, #F59E0B 100%)",
+                        },
+                        animation: {
+                            "fade-in": "fadeIn 0.6s ease-out",
+                            "slide-up": "slideUp 0.6s ease-out",
+                            "slide-in-right": "slideInRight 0.4s ease-out",
+                        },
+                        keyframes: {
+                            fadeIn: {
+                                "0%": { opacity: "0" },
+                                "100%": { opacity: "1" },
+                            },
+                            slideUp: {
+                                "0%": { opacity: "0", transform: "translateY(20px)" },
+                                "100%": { opacity: "1", transform: "translateY(0)" },
+                            },
+                            slideInRight: {
+                                "0%": { opacity: "0", transform: "translateX(100%)" },
+                                "100%": { opacity: "1", transform: "translateX(0)" },
+                            },
+                        },
+                    },
+                },
+            };
+        </script>
+
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="css/custom.css" />
+    </head>
+    <body class="font-sans text-neutral-600 antialiased bg-white">
+        <!-- Skip to main content (Accessibility) -->
+        <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-primary text-white px-4 py-2 rounded-lg z-50">
+            Skip to main content
+        </a>
+
+        <!-- ============================================
+         HEADER / NAVIGATION
+         data-cms-section="header"
+    ============================================ -->
+        <header
+            id="header"
+            data-cms-section="header"
+            class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-white/20 shadow-sm"
+        >
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <!-- Logo -->
+                    <a href="#" class="flex items-center space-x-3" data-cms-field="logo">
+                        <div class="w-10 h-10 bg-gradient-primary rounded-xl flex items-center justify-center shadow-lg">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"
+                                />
+                            </svg>
+                        </div>
+                        <div class="hidden sm:block">
+                            <span class="text-xl font-bold text-neutral-800" data-cms-field="school_name">SMA AL-MANAR</span>
+                            <span class="block text-xs text-neutral-600 font-medium">CIBARUSAH</span>
+                        </div>
+                    </a>
+
+                    <!-- Desktop Navigation -->
+                    <nav class="hidden lg:flex items-center space-x-8" data-cms-field="nav_links">
+                        <a href="#hero" class="text-neutral-700 hover:text-primary font-semibold transition-colors relative group">
+                            Beranda
+                            <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                        </a>
+                        <a href="#about" class="text-neutral-700 hover:text-primary font-semibold transition-colors relative group">
+                            Tentang
+                            <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                        </a>
+                        <a href="#programs" class="text-neutral-700 hover:text-primary font-semibold transition-colors relative group">
+                            Program
+                            <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                        </a>
+                        <a href="#facilities" class="text-neutral-700 hover:text-primary font-semibold transition-colors relative group">
+                            Fasilitas
+                            <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                        </a>
+                        <a href="#activities" class="text-neutral-700 hover:text-primary font-semibold transition-colors relative group">
+                            Kegiatan
+                            <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                        </a>
+                        <a href="#cta" class="text-neutral-700 hover:text-primary font-semibold transition-colors relative group">
+                            Kontak
+                            <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                        </a>
+                    </nav>
+
+                    <!-- CTA Buttons -->
+                    <div class="hidden lg:flex items-center space-x-4" data-cms-field="cta_buttons">
+                        <a
+                            href="https://pembelajaran.smaalmanarcibarusah.sch.id/"
+                            target="_blank"
+                            class="px-5 py-2.5 border-2 border-primary text-primary font-semibold rounded-full hover:bg-primary hover:text-white transition-all duration-300 shadow-sm hover:shadow-md"
+                        >
+                            E-Learning
+                        </a>
+                        <a
+                            href="#cta"
+                            class="px-6 py-2.5 bg-gradient-cta text-white font-semibold rounded-full shadow-glow-accent hover:shadow-xl hover:scale-105 transition-all duration-300"
+                        >
+                            Daftar PPDB
+                        </a>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button
+                        id="mobile-menu-btn"
+                        class="lg:hidden p-2 rounded-lg bg-white/50 hover:bg-white/80 transition-colors border border-white/30"
+                        aria-label="Toggle menu"
+                        aria-expanded="false"
+                    >
+                        <svg class="w-6 h-6 text-neutral-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="lg:hidden hidden bg-white/98 backdrop-blur-xl border-t border-neutral-200 shadow-lg" aria-hidden="true">
+                <div class="px-4 py-6 space-y-4">
+                    <nav class="space-y-3" data-cms-field="nav_links">
+                        <a
+                            href="#hero"
+                            class="block py-3 px-4 text-neutral-700 hover:text-primary font-semibold rounded-lg hover:bg-neutral-50 transition-colors"
+                            >Beranda</a
+                        >
+                        <a
+                            href="#about"
+                            class="block py-3 px-4 text-neutral-700 hover:text-primary font-semibold rounded-lg hover:bg-neutral-50 transition-colors"
+                            >Tentang</a
+                        >
+                        <a
+                            href="#programs"
+                            class="block py-3 px-4 text-neutral-700 hover:text-primary font-semibold rounded-lg hover:bg-neutral-50 transition-colors"
+                            >Program</a
+                        >
+                        <a
+                            href="#facilities"
+                            class="block py-3 px-4 text-neutral-700 hover:text-primary font-semibold rounded-lg hover:bg-neutral-50 transition-colors"
+                            >Fasilitas</a
+                        >
+                        <a
+                            href="#activities"
+                            class="block py-3 px-4 text-neutral-700 hover:text-primary font-semibold rounded-lg hover:bg-neutral-50 transition-colors"
+                            >Kegiatan</a
+                        >
+                        <a
+                            href="#cta"
+                            class="block py-3 px-4 text-neutral-700 hover:text-primary font-semibold rounded-lg hover:bg-neutral-50 transition-colors"
+                            >Kontak</a
+                        >
+                    </nav>
+                    <div class="pt-4 space-y-3" data-cms-field="cta_buttons">
+                        <a
+                            href="https://pembelajaran.smaalmanarcibarusah.sch.id/"
+                            target="_blank"
+                            class="block w-full px-5 py-3 border-2 border-primary text-primary font-semibold rounded-full text-center hover:bg-primary hover:text-white transition-all duration-300"
+                        >
+                            E-Learning
+                        </a>
+                        <a
+                            href="#cta"
+                            class="block w-full px-6 py-3 bg-gradient-cta text-white font-semibold rounded-full text-center shadow-md hover:shadow-lg transition-all duration-300"
+                        >
+                            Daftar PPDB
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ============================================
+         MAIN CONTENT
+    ============================================ -->
+        <main id="main">
+            <!-- ============================================
+             HERO SECTION
+             data-cms-section="hero"
+        ============================================ -->
+            <section id="hero" data-cms-section="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+                <!-- Background Image -->
+                <div
+                    class="absolute inset-0 bg-cover bg-center bg-no-repeat"
+                    style="
+                        background-image: url(&quot;https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2070&q=80&quot;);
+                    "
+                    data-cms-field="hero_image"
+                ></div>
+
+                <!-- Gradient Overlay -->
+                <div class="absolute inset-0 bg-gradient-hero"></div>
+
+                <!-- Content -->
+                <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-20">
+                    <div class="max-w-4xl mx-auto space-y-8">
+                        <!-- Badge -->
+                        <div
+                            class="inline-flex items-center px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full border border-white/20"
+                            data-cms-field="hero_badge"
+                        >
+                            <span class="w-2 h-2 bg-green-400 rounded-full mr-2 animate-pulse"></span>
+                            <span class="text-white/90 text-sm font-medium">Penerimaan Siswa Baru 2025/2026 Dibuka</span>
+                        </div>
+
+                        <!-- Title -->
+                        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight" data-cms-field="hero_title">
+                            Mewujudkan Generasi<br />
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-green-300 to-emerald-200">Berbudi Pekerti Luhur</span
+                            ><br />
+                            dan Berprestasi
+                        </h1>
+
+                        <!-- Subtitle -->
+                        <p class="text-lg sm:text-xl text-white/80 max-w-2xl mx-auto" data-cms-field="hero_subtitle">
+                            SMA AL-MANAR CIBARUSAH hadir dengan pendidikan berkualitas yang menggabungkan nilai IMTAQ dan IPTEK untuk mencetak
+                            generasi unggul.
+                        </p>
+
+                        <!-- CTA Buttons -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-cms-field="hero_cta">
+                            <a
+                                href="#cta"
+                                class="w-full sm:w-auto px-8 py-4 bg-gradient-cta text-white font-semibold rounded-full shadow-glow-accent hover:shadow-xl hover:scale-105 transition-all duration-300 text-lg"
+                                data-cms-field="cta_primary"
+                            >
+                                Daftar Sekarang
+                            </a>
+                            <a
+                                href="#about"
+                                class="w-full sm:w-auto px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-full border-2 border-white/30 hover:bg-white/20 transition-all duration-300 text-lg"
+                                data-cms-field="cta_secondary"
+                            >
+                                Tentang Sekolah
+                            </a>
+                        </div>
+
+                        <!-- Trust Badges -->
+                        <div class="flex flex-wrap items-center justify-center gap-6 pt-8" data-cms-field="trust_badges">
+                            <div class="flex items-center space-x-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
+                                <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        fill-rule="evenodd"
+                                        d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                                        clip-rule="evenodd"
+                                    />
+                                </svg>
+                                <span class="text-white/90 text-sm font-medium">Terakreditasi</span>
+                            </div>
+                            <div class="flex items-center space-x-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
+                                <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <span class="text-white/90 text-sm font-medium">Gratis SPP 3 Tahun</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scroll Indicator -->
+                <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+                    <a href="#stats" class="text-white/60 hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                        </svg>
+                    </a>
+                </div>
+            </section>
+
+            <!-- ============================================
+             QUICK STATS / TRUST BAR
+             data-cms-section="stats"
+        ============================================ -->
+            <section id="stats" data-cms-section="stats" class="relative py-16 bg-gradient-soft">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-8" data-cms-field="stats">
+                        <!-- Stat 1 -->
+                        <div class="text-center group">
+                            <div
+                                class="text-4xl sm:text-5xl font-bold text-primary mb-2 group-hover:scale-110 transition-transform duration-300"
+                                data-cms-field="stat_1_value"
+                            >
+                                15+
+                            </div>
+                            <div class="text-neutral-600 font-medium" data-cms-field="stat_1_label">Tahun Berdiri</div>
+                        </div>
+                        <!-- Stat 2 -->
+                        <div class="text-center group">
+                            <div
+                                class="text-4xl sm:text-5xl font-bold text-primary mb-2 group-hover:scale-110 transition-transform duration-300"
+                                data-cms-field="stat_2_value"
+                            >
+                                500+
+                            </div>
+                            <div class="text-neutral-600 font-medium" data-cms-field="stat_2_label">Siswa Aktif</div>
+                        </div>
+                        <!-- Stat 3 -->
+                        <div class="text-center group">
+                            <div
+                                class="text-4xl sm:text-5xl font-bold text-primary mb-2 group-hover:scale-110 transition-transform duration-300"
+                                data-cms-field="stat_3_value"
+                            >
+                                35+
+                            </div>
+                            <div class="text-neutral-600 font-medium" data-cms-field="stat_3_label">Guru Profesional</div>
+                        </div>
+                        <!-- Stat 4 -->
+                        <div class="text-center group">
+                            <div
+                                class="text-4xl sm:text-5xl font-bold text-primary mb-2 group-hover:scale-110 transition-transform duration-300"
+                                data-cms-field="stat_4_value"
+                            >
+                                2000+
+                            </div>
+                            <div class="text-neutral-600 font-medium" data-cms-field="stat_4_label">Alumni Sukses</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================
+             ABOUT / SCHOOL IDENTITY
+             data-cms-section="about"
+        ============================================ -->
+            <section id="about" data-cms-section="about" class="py-24 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid lg:grid-cols-2 gap-16 items-center">
+                        <!-- Left: Content -->
+                        <div class="space-y-8">
+                            <!-- Section Label -->
+                            <div class="inline-flex items-center px-4 py-2 bg-secondary-light rounded-full">
+                                <span class="text-primary font-semibold text-sm">Tentang Kami</span>
+                            </div>
+
+                            <!-- Title -->
+                            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-neutral-900 leading-tight" data-cms-field="about_title">
+                                Membangun Karakter,<br />
+                                <span class="text-primary">Mencetak Prestasi</span>
+                            </h2>
+
+                            <!-- Description -->
+                            <p class="text-lg text-neutral-600 leading-relaxed" data-cms-field="about_description">
+                                SMA AL-MANAR CIBARUSAH senantiasa berupaya memenuhi kebutuhan dan harapan masyarakat di bidang pendidikan. Dengan
+                                dukungan fasilitas modern dan tenaga pengajar profesional, kami berkomitmen menghasilkan lulusan berkualitas yang
+                                mampu melanjutkan ke jenjang pendidikan lebih tinggi.
+                            </p>
+
+                            <!-- Vision -->
+                            <div class="bg-gradient-soft rounded-2xl p-6 border border-neutral-100">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M10 12a2 2 0 100-4 2 2 0 000 4z" />
+                                            <path
+                                                fill-rule="evenodd"
+                                                d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z"
+                                                clip-rule="evenodd"
+                                            />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-lg font-bold text-neutral-900 mb-2">Visi Kami</h3>
+                                        <p class="text-neutral-600 leading-relaxed" data-cms-field="vision_statement">
+                                            Mewujudkan insan Indonesia yang berbudi pekerti luhur, berbudaya, berwawasan lingkungan, unggul dalam
+                                            prestasi, serta kompetitif dalam dunia global.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right: Mission Cards -->
+                        <div class="space-y-4" data-cms-field="mission_items">
+                            <h3 class="text-xl font-bold text-neutral-900 mb-6">Misi Sekolah</h3>
+
+                            <!-- Mission Card 1 -->
+                            <div
+                                class="bg-white rounded-xl p-5 shadow-card hover:shadow-elevated transition-all duration-300 border border-neutral-100 group"
+                            >
+                                <div class="flex items-start space-x-4">
+                                    <div
+                                        class="w-10 h-10 bg-secondary-light rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-primary group-hover:text-white transition-colors duration-300"
+                                    >
+                                        <span class="font-bold text-primary group-hover:text-white">1</span>
+                                    </div>
+                                    <p class="text-neutral-600" data-cms-field="mission_1">
+                                        Meningkatkan mutu pendidikan yang mengacu pada nilai IMTAQ dan IPTEK
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Mission Card 2 -->
+                            <div
+                                class="bg-white rounded-xl p-5 shadow-card hover:shadow-elevated transition-all duration-300 border border-neutral-100 group"
+                            >
+                                <div class="flex items-start space-x-4">
+                                    <div
+                                        class="w-10 h-10 bg-secondary-light rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-primary group-hover:text-white transition-colors duration-300"
+                                    >
+                                        <span class="font-bold text-primary group-hover:text-white">2</span>
+                                    </div>
+                                    <p class="text-neutral-600" data-cms-field="mission_2">
+                                        Mengoptimalkan seluruh komponen sekolah untuk pembelajaran yang optimal
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Mission Card 3 -->
+                            <div
+                                class="bg-white rounded-xl p-5 shadow-card hover:shadow-elevated transition-all duration-300 border border-neutral-100 group"
+                            >
+                                <div class="flex items-start space-x-4">
+                                    <div
+                                        class="w-10 h-10 bg-secondary-light rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-primary group-hover:text-white transition-colors duration-300"
+                                    >
+                                        <span class="font-bold text-primary group-hover:text-white">3</span>
+                                    </div>
+                                    <p class="text-neutral-600" data-cms-field="mission_3">
+                                        Mengedepankan pendidikan karakter dan menanamkan kedisiplinan
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Mission Card 4 -->
+                            <div
+                                class="bg-white rounded-xl p-5 shadow-card hover:shadow-elevated transition-all duration-300 border border-neutral-100 group"
+                            >
+                                <div class="flex items-start space-x-4">
+                                    <div
+                                        class="w-10 h-10 bg-secondary-light rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-primary group-hover:text-white transition-colors duration-300"
+                                    >
+                                        <span class="font-bold text-primary group-hover:text-white">4</span>
+                                    </div>
+                                    <p class="text-neutral-600" data-cms-field="mission_4">
+                                        Menumbuhkan budaya gemar membaca dengan program literasi
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Values Badges -->
+                    <div class="mt-16 flex flex-wrap justify-center gap-4" data-cms-field="values">
+                        <div class="px-6 py-3 bg-gradient-primary text-white rounded-full font-semibold shadow-glow">IMTAQ</div>
+                        <div class="px-6 py-3 bg-gradient-primary text-white rounded-full font-semibold shadow-glow">IPTEK</div>
+                        <div class="px-6 py-3 bg-gradient-primary text-white rounded-full font-semibold shadow-glow">Karakter</div>
+                        <div class="px-6 py-3 bg-gradient-primary text-white rounded-full font-semibold shadow-glow">Prestasi</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================
+             ACADEMIC PROGRAMS
+             data-cms-section="programs"
+        ============================================ -->
+            <section id="programs" data-cms-section="programs" class="py-24 bg-gradient-soft">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Section Header -->
+                    <div class="text-center max-w-3xl mx-auto mb-16">
+                        <div class="inline-flex items-center px-4 py-2 bg-secondary-light rounded-full mb-4">
+                            <span class="text-primary font-semibold text-sm">Program Akademik</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-neutral-900 mb-4" data-cms-field="programs_title">
+                            Program Unggulan
+                        </h2>
+                        <p class="text-lg text-neutral-600" data-cms-field="programs_description">
+                            Program pendidikan berkualitas yang dirancang untuk mengembangkan potensi akademik dan karakter siswa.
+                        </p>
+                    </div>
+
+                    <!-- Program Cards -->
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" data-cms-field="programs">
+                        <!-- Program 1: MIPA -->
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-card hover:shadow-elevated transition-all duration-300 border border-neutral-100 group"
+                        >
+                            <div
+                                class="w-16 h-16 bg-gradient-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"
+                            >
+                                <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"
+                                    />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-neutral-900 mb-3" data-cms-field="program_1_title">MIPA</h3>
+                            <p class="text-neutral-600 mb-6" data-cms-field="program_1_description">
+                                Matematika dan Ilmu Pengetahuan Alam dengan fokus pada pengembangan logika, analisis, dan pemahaman sains.
+                            </p>
+                            <ul class="space-y-2" data-cms-field="program_1_features">
+                                <li class="flex items-center text-neutral-600">
+                                    <svg class="w-5 h-5 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                    Laboratorium Sains Lengkap
+                                </li>
+                                <li class="flex items-center text-neutral-600">
+                                    <svg class="w-5 h-5 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                    Olimpiade Sains
+                                </li>
+                                <li class="flex items-center text-neutral-600">
+                                    <svg class="w-5 h-5 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                    Riset Ilmiah
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Program 2: IPS -->
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-card hover:shadow-elevated transition-all duration-300 border border-neutral-100 group"
+                        >
+                            <div
+                                class="w-16 h-16 bg-gradient-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"
+                            >
+                                <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"
+                                    />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-neutral-900 mb-3" data-cms-field="program_2_title">IPS</h3>
+                            <p class="text-neutral-600 mb-6" data-cms-field="program_2_description">
+                                Ilmu Pengetahuan Sosial dengan fokus pada pemahaman masyarakat, ekonomi, dan dinamika sosial.
+                            </p>
+                            <ul class="space-y-2" data-cms-field="program_2_features">
+                                <li class="flex items-center text-neutral-600">
+                                    <svg class="w-5 h-5 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                    Studi Lapangan
+                                </li>
+                                <li class="flex items-center text-neutral-600">
+                                    <svg class="w-5 h-5 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                    Diskusi Aktif
+                                </li>
+                                <li class="flex items-center text-neutral-600">
+                                    <svg class="w-5 h-5 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                    Kewirausahaan
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Program 3: Tahfidz -->
+                        <div
+                            class="bg-white rounded-2xl p-8 shadow-card hover:shadow-elevated transition-all duration-300 border border-neutral-100 group"
+                        >
+                            <div
+                                class="w-16 h-16 bg-gradient-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"
+                            >
+                                <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        fill-rule="evenodd"
+                                        d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z"
+                                        clip-rule="evenodd"
+                                    />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold text-neutral-900 mb-3" data-cms-field="program_3_title">Tahfidz Quran</h3>
+                            <p class="text-neutral-600 mb-6" data-cms-field="program_3_description">
+                                Program khusus menghafal Al-Quran dengan metode yang sistematis dan pembimbing bersanad.
+                            </p>
+                            <ul class="space-y-2" data-cms-field="program_3_features">
+                                <li class="flex items-center text-neutral-600">
+                                    <svg class="w-5 h-5 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                    Target Hafalan
+                                </li>
+                                <li class="flex items-center text-neutral-600">
+                                    <svg class="w-5 h-5 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                    Murajaah Rutin
+                                </li>
+                                <li class="flex items-center text-neutral-600">
+                                    <svg class="w-5 h-5 text-primary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                    Ujian Tahfidz
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Achievements -->
+                    <div class="mt-16 bg-white rounded-2xl p-8 shadow-card border border-neutral-100" data-cms-field="achievements">
+                        <h3 class="text-2xl font-bold text-neutral-900 text-center mb-8">Prestasi Kami</h3>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-accent mb-1">Juara 1</div>
+                                <div class="text-neutral-600 text-sm">Futsal 2022</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-accent mb-1">100+</div>
+                                <div class="text-neutral-600 text-sm">Siswa Lulus PTN</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-accent mb-1">A</div>
+                                <div class="text-neutral-600 text-sm">Akreditasi Sekolah</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-accent mb-1">50+</div>
+                                <div class="text-neutral-600 text-sm">Penghargaan</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================
+             FACILITIES SHOWCASE
+             data-cms-section="facilities"
+        ============================================ -->
+            <section id="facilities" data-cms-section="facilities" class="py-24 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Section Header -->
+                    <div class="text-center max-w-3xl mx-auto mb-16">
+                        <div class="inline-flex items-center px-4 py-2 bg-secondary-light rounded-full mb-4">
+                            <span class="text-primary font-semibold text-sm">Fasilitas Sekolah</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-neutral-900 mb-4" data-cms-field="facilities_title">
+                            Fasilitas Modern
+                        </h2>
+                        <p class="text-lg text-neutral-600" data-cms-field="facilities_description">
+                            Fasilitas lengkap dan modern untuk mendukung proses pembelajaran yang optimal dan nyaman.
+                        </p>
+                    </div>
+
+                    <!-- Facilities Grid -->
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" data-cms-field="facilities">
+                        <!-- Facility 1 -->
+                        <div class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300">
+                            <div class="aspect-[4/3] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Laboratorium Komputer"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="facility_1_image"
+                                />
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6">
+                                <div class="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M2 5a2 2 0 012-2h12a2 2 0 012 2v2a2 2 0 100 4v2a2 2 0 01-2 2H4a2 2 0 01-2-2v-2a2 2 0 100-4V5zm3.293 1.293a1 1 0 011.414 0l3 3a1 1 0 010 1.414l-3 3a1 1 0 01-1.414-1.414L7.586 10 5.293 7.707a1 1 0 010-1.414zM11 12a1 1 0 100 2h3a1 1 0 100-2h-3z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-1" data-cms-field="facility_1_name">Laboratorium Komputer</h3>
+                                <p class="text-white/80 text-sm" data-cms-field="facility_1_description">
+                                    Komputer modern dengan akses internet cepat
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Facility 2 -->
+                        <div class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300">
+                            <div class="aspect-[4/3] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1568667256549-094345857637?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Perpustakaan"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="facility_2_image"
+                                />
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6">
+                                <div class="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"
+                                        />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-1" data-cms-field="facility_2_name">Perpustakaan</h3>
+                                <p class="text-white/80 text-sm" data-cms-field="facility_2_description">
+                                    Koleksi buku lengkap dan ruang baca nyaman
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Facility 3 -->
+                        <div class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300">
+                            <div class="aspect-[4/3] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Lapangan Olahraga"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="facility_3_image"
+                                />
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6">
+                                <div class="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-1" data-cms-field="facility_3_name">Lapangan Olahraga</h3>
+                                <p class="text-white/80 text-sm" data-cms-field="facility_3_description">Futsal, basket, dan voli</p>
+                            </div>
+                        </div>
+
+                        <!-- Facility 4 -->
+                        <div class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300">
+                            <div class="aspect-[4/3] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Ruang Kelas"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="facility_4_image"
+                                />
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6">
+                                <div class="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"
+                                        />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-1" data-cms-field="facility_4_name">Ruang Kelas</h3>
+                                <p class="text-white/80 text-sm" data-cms-field="facility_4_description">Kelas nyaman dengan AC dan proyektor</p>
+                            </div>
+                        </div>
+
+                        <!-- Facility 5 -->
+                        <div class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300">
+                            <div class="aspect-[4/3] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1564121211835-e88c852648ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Masjid"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="facility_5_image"
+                                />
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6">
+                                <div class="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M10 2a1 1 0 011 1v1.323l3.954 1.582 1.599-.8a1 1 0 01.894 1.79l-1.233.616 1.738 5.42a1 1 0 01-.285 1.05A3.989 3.989 0 0115 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.633.019c-.353-.08-.72-.135-1.1-.155l-1.6 4.8a1 1 0 01-1.9 0l-1.6-4.8c-.38.02-.747.075-1.1.155a1 1 0 01-.633-.019A3.989 3.989 0 015 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.285-1.05l1.738-5.42-1.233-.617a1 1 0 01.894-1.788l1.599.799L9 4.323V3a1 1 0 011-1z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-1" data-cms-field="facility_5_name">Masjid Sekolah</h3>
+                                <p class="text-white/80 text-sm" data-cms-field="facility_5_description">Tempat ibadah yang luas dan nyaman</p>
+                            </div>
+                        </div>
+
+                        <!-- Facility 6 -->
+                        <div class="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300">
+                            <div class="aspect-[4/3] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Laboratorium Sains"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="facility_6_image"
+                                />
+                            </div>
+                            <div class="absolute inset-0 bg-gradient-to-t from-neutral-900/80 via-neutral-900/20 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6">
+                                <div class="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                        <path
+                                            fill-rule="evenodd"
+                                            d="M7 2a1 1 0 00-.707 1.707L7 4.414v3.758a1 1 0 01-.293.707l-4 4C.817 14.769 2.156 18 4.828 18h10.343c2.673 0 4.012-3.231 2.122-5.121l-4-4A1 1 0 0113 8.172V4.414l.707-.707A1 1 0 0013 2H7zm2 6.172V4h2v4.172a3 3 0 00.879 2.12l1.027 1.028a4 4 0 00-2.171.102l-.47.156a4 4 0 01-2.53 0l-.563-.187a1.993 1.993 0 00-.114-.035l1.063-1.063A3 3 0 009 8.172z"
+                                            clip-rule="evenodd"
+                                        />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mb-1" data-cms-field="facility_6_name">Laboratorium Sains</h3>
+                                <p class="text-white/80 text-sm" data-cms-field="facility_6_description">Peralatan praktikum lengkap</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================
+             SCHOOL ACTIVITIES
+             data-cms-section="activities"
+        ============================================ -->
+            <section id="activities" data-cms-section="activities" class="py-24 bg-gradient-soft">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Section Header -->
+                    <div class="text-center max-w-3xl mx-auto mb-16">
+                        <div class="inline-flex items-center px-4 py-2 bg-secondary-light rounded-full mb-4">
+                            <span class="text-primary font-semibold text-sm">Kegiatan Sekolah</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-neutral-900 mb-4" data-cms-field="activities_title">
+                            Kehidupan Sekolah
+                        </h2>
+                        <p class="text-lg text-neutral-600" data-cms-field="activities_description">
+                            Berbagai kegiatan positif untuk mengembangkan potensi dan karakter siswa.
+                        </p>
+                    </div>
+
+                    <!-- Activities Grid -->
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" data-cms-field="activities">
+                        <!-- Activity 1 -->
+                        <div class="bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300 group">
+                            <div class="aspect-[16/10] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="ANBK"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="activity_1_image"
+                                />
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span
+                                        class="px-3 py-1 bg-secondary-light text-primary text-xs font-semibold rounded-full"
+                                        data-cms-field="activity_1_category"
+                                        >Akademik</span
+                                    >
+                                    <span class="text-neutral-400 text-sm" data-cms-field="activity_1_date">Nov 2024</span>
+                                </div>
+                                <h3 class="text-xl font-bold text-neutral-900 mb-2" data-cms-field="activity_1_title">ANBK SMA AL-MANAR 2024</h3>
+                                <p class="text-neutral-600 text-sm" data-cms-field="activity_1_description">
+                                    Mengikuti Asesmen Nasional Berbasis Komputer untuk mengukur capaian pembelajaran.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Activity 2 -->
+                        <div class="bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300 group">
+                            <div class="aspect-[16/10] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Pemilihan Ketua OSIS"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="activity_2_image"
+                                />
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span
+                                        class="px-3 py-1 bg-secondary-light text-primary text-xs font-semibold rounded-full"
+                                        data-cms-field="activity_2_category"
+                                        >Kesiswaan</span
+                                    >
+                                    <span class="text-neutral-400 text-sm" data-cms-field="activity_2_date">Nov 2024</span>
+                                </div>
+                                <h3 class="text-xl font-bold text-neutral-900 mb-2" data-cms-field="activity_2_title">Pemilihan Ketua OSIS</h3>
+                                <p class="text-neutral-600 text-sm" data-cms-field="activity_2_description">
+                                    Mengajarkan demokrasi dan kepemimpinan kepada peserta didik melalui pemilihan ketua OSIS.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Activity 3 -->
+                        <div class="bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300 group">
+                            <div class="aspect-[16/10] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Literasi"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="activity_3_image"
+                                />
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span
+                                        class="px-3 py-1 bg-secondary-light text-primary text-xs font-semibold rounded-full"
+                                        data-cms-field="activity_3_category"
+                                        >Literasi</span
+                                    >
+                                    <span class="text-neutral-400 text-sm" data-cms-field="activity_3_date">Nov 2024</span>
+                                </div>
+                                <h3 class="text-xl font-bold text-neutral-900 mb-2" data-cms-field="activity_3_title">Kegiatan Literasi</h3>
+                                <p class="text-neutral-600 text-sm" data-cms-field="activity_3_description">
+                                    Kegiatan literasi di perpustakaan untuk menumbuhkan budaya gemar membaca.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Activity 4 -->
+                        <div class="bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300 group">
+                            <div class="aspect-[16/10] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Turnamen Futsal"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="activity_4_image"
+                                />
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span
+                                        class="px-3 py-1 bg-secondary-light text-primary text-xs font-semibold rounded-full"
+                                        data-cms-field="activity_4_category"
+                                        >Olahraga</span
+                                    >
+                                    <span class="text-neutral-400 text-sm" data-cms-field="activity_4_date">2023</span>
+                                </div>
+                                <h3 class="text-xl font-bold text-neutral-900 mb-2" data-cms-field="activity_4_title">Turnamen Futsal</h3>
+                                <p class="text-neutral-600 text-sm" data-cms-field="activity_4_description">
+                                    Juara Pertama Fun Game Futsal Tingkat SMA/K Sederajat tahun 2022.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Activity 5 -->
+                        <div class="bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300 group">
+                            <div class="aspect-[16/10] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="PPDB"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="activity_5_image"
+                                />
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span
+                                        class="px-3 py-1 bg-secondary-light text-primary text-xs font-semibold rounded-full"
+                                        data-cms-field="activity_5_category"
+                                        >Penerimaan</span
+                                    >
+                                    <span class="text-neutral-400 text-sm" data-cms-field="activity_5_date">2024</span>
+                                </div>
+                                <h3 class="text-xl font-bold text-neutral-900 mb-2" data-cms-field="activity_5_title">PPDB 2024/2025</h3>
+                                <p class="text-neutral-600 text-sm" data-cms-field="activity_5_description">
+                                    Penerimaan Peserta Didik Baru dengan program Gratis SPP 3 Tahun.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Activity 6 -->
+                        <div class="bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300 group">
+                            <div class="aspect-[16/10] bg-neutral-200 overflow-hidden">
+                                <img
+                                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="IPTEK"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                    data-cms-field="activity_6_image"
+                                />
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span
+                                        class="px-3 py-1 bg-secondary-light text-primary text-xs font-semibold rounded-full"
+                                        data-cms-field="activity_6_category"
+                                        >Teknologi</span
+                                    >
+                                    <span class="text-neutral-400 text-sm" data-cms-field="activity_6_date">2024</span>
+                                </div>
+                                <h3 class="text-xl font-bold text-neutral-900 mb-2" data-cms-field="activity_6_title">Pengenalan IPTEK</h3>
+                                <p class="text-neutral-600 text-sm" data-cms-field="activity_6_description">
+                                    Pengenalan teknologi kepada peserta didik untuk menghadapi era digital.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================
+             STUDENT TESTIMONIALS
+             data-cms-section="testimonials"
+        ============================================ -->
+            <section id="testimonials" data-cms-section="testimonials" class="py-24 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Section Header -->
+                    <div class="text-center max-w-3xl mx-auto mb-16">
+                        <div class="inline-flex items-center px-4 py-2 bg-secondary-light rounded-full mb-4">
+                            <span class="text-primary font-semibold text-sm">Kata Siswa</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-neutral-900 mb-4" data-cms-field="testimonials_title">
+                            Apa Kata Siswa Kami?
+                        </h2>
+                        <p class="text-lg text-neutral-600" data-cms-field="testimonials_description">
+                            Pengalaman siswa dalam belajar dan berkembang di SMA AL-MANAR CIBARUSAH.
+                        </p>
+                    </div>
+
+                    <!-- Testimonials Grid -->
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" data-cms-field="testimonials">
+                        <!-- Testimonial 1 -->
+                        <div class="bg-gradient-soft rounded-2xl p-6 border border-neutral-100 hover:shadow-card transition-all duration-300">
+                            <div class="flex items-center space-x-1 mb-4">
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="text-neutral-600 mb-6 italic" data-cms-field="testimonial_1_quote">"Asik, menarik dan seru"</p>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-gradient-primary rounded-full flex items-center justify-center text-white font-bold">H</div>
+                                <div>
+                                    <div class="font-semibold text-neutral-900" data-cms-field="testimonial_1_name">Haniya Haifa Izzati</div>
+                                    <div class="text-sm text-neutral-500" data-cms-field="testimonial_1_program">MIPA</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="bg-gradient-soft rounded-2xl p-6 border border-neutral-100 hover:shadow-card transition-all duration-300">
+                            <div class="flex items-center space-x-1 mb-4">
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="text-neutral-600 mb-6 italic" data-cms-field="testimonial_2_quote">
+                                "Sekolah di SMA Al-Manar sangatlah asik, karena guru dan tenaga kependidikannya yang friendly"
+                            </p>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-gradient-primary rounded-full flex items-center justify-center text-white font-bold">K</div>
+                                <div>
+                                    <div class="font-semibold text-neutral-900" data-cms-field="testimonial_2_name">Karisma Aulia</div>
+                                    <div class="text-sm text-neutral-500" data-cms-field="testimonial_2_program">MIPA</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="bg-gradient-soft rounded-2xl p-6 border border-neutral-100 hover:shadow-card transition-all duration-300">
+                            <div class="flex items-center space-x-1 mb-4">
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="text-neutral-600 mb-6 italic" data-cms-field="testimonial_3_quote">"Pembelajaran yang seru dan asik"</p>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-gradient-primary rounded-full flex items-center justify-center text-white font-bold">N</div>
+                                <div>
+                                    <div class="font-semibold text-neutral-900" data-cms-field="testimonial_3_name">Nabilqy Azka Maulana</div>
+                                    <div class="text-sm text-neutral-500" data-cms-field="testimonial_3_program">MIPA</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 4 -->
+                        <div class="bg-gradient-soft rounded-2xl p-6 border border-neutral-100 hover:shadow-card transition-all duration-300">
+                            <div class="flex items-center space-x-1 mb-4">
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                                    />
+                                </svg>
+                            </div>
+                            <p class="text-neutral-600 mb-6 italic" data-cms-field="testimonial_4_quote">
+                                "Proses pembelajarannya sangat seru dan tidak membosankan"
+                            </p>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-gradient-primary rounded-full flex items-center justify-center text-white font-bold">N</div>
+                                <div>
+                                    <div class="font-semibold text-neutral-900" data-cms-field="testimonial_4_name">Nuraisyah Syarfa Hasani</div>
+                                    <div class="text-sm text-neutral-500" data-cms-field="testimonial_4_program">MIPA</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================
+             ADMISSIONS CTA SECTION
+             data-cms-section="cta"
+        ============================================ -->
+            <section id="cta" data-cms-section="cta" class="py-24 bg-gradient-primary relative overflow-hidden">
+                <!-- Background Pattern -->
+                <div class="absolute inset-0 opacity-10">
+                    <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                        <defs>
+                            <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                                <path d="M 10 0 L 0 0 0 10" fill="none" stroke="white" stroke-width="0.5" />
+                            </pattern>
+                        </defs>
+                        <rect width="100" height="100" fill="url(#grid)" />
+                    </svg>
+                </div>
+
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                    <div class="grid lg:grid-cols-2 gap-12 items-center">
+                        <!-- Left: Content -->
+                        <div class="text-white space-y-8">
+                            <div class="inline-flex items-center px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full">
+                                <span class="font-semibold text-sm">Penerimaan Siswa Baru</span>
+                            </div>
+                            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight" data-cms-field="cta_title">
+                                Bergabunglah Bersama<br />
+                                <span class="text-amber-300">Kami di SMA AL-MANAR</span>
+                            </h2>
+                            <p class="text-lg text-white/80" data-cms-field="cta_description">
+                                Wujudkan masa depan gemilang dengan pendidikan berkualitas yang menggabungkan nilai IMTAQ dan IPTEK. Daftar sekarang
+                                dan nikmati program Gratis SPP 3 Tahun!
+                            </p>
+
+                            <!-- Benefits -->
+                            <div class="space-y-4" data-cms-field="benefits">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-6 h-6 bg-amber-400 rounded-full flex items-center justify-center">
+                                        <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                fill-rule="evenodd"
+                                                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                                clip-rule="evenodd"
+                                            />
+                                        </svg>
+                                    </div>
+                                    <span class="text-white/90">Gratis SPP 3 Tahun</span>
+                                </div>
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-6 h-6 bg-amber-400 rounded-full flex items-center justify-center">
+                                        <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                fill-rule="evenodd"
+                                                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                                clip-rule="evenodd"
+                                            />
+                                        </svg>
+                                    </div>
+                                    <span class="text-white/90">Guru Profesional dan Berpengalaman</span>
+                                </div>
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-6 h-6 bg-amber-400 rounded-full flex items-center justify-center">
+                                        <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                fill-rule="evenodd"
+                                                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                                clip-rule="evenodd"
+                                            />
+                                        </svg>
+                                    </div>
+                                    <span class="text-white/90">Fasilitas Modern dan Lengkap</span>
+                                </div>
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-6 h-6 bg-amber-400 rounded-full flex items-center justify-center">
+                                        <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                fill-rule="evenodd"
+                                                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                                clip-rule="evenodd"
+                                            />
+                                        </svg>
+                                    </div>
+                                    <span class="text-white/90">Program Tahfidz Quran</span>
+                                </div>
+                            </div>
+
+                            <!-- CTA Buttons -->
+                            <div class="flex flex-col sm:flex-row gap-4">
+                                <a
+                                    href="https://wa.me/6285777492929?text=Halo,%20saya%20ingin%20mendaftar%20PPDB%20SMA%20AL-MANAR%20CIBARUSAH"
+                                    target="_blank"
+                                    class="inline-flex items-center justify-center px-8 py-4 bg-gradient-cta text-white font-semibold rounded-full shadow-glow-accent hover:shadow-xl hover:scale-105 transition-all duration-300"
+                                    data-cms-field="whatsapp_button"
+                                >
+                                    <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                                        />
+                                    </svg>
+                                    Daftar via WhatsApp
+                                </a>
+                                <a
+                                    href="#hero"
+                                    class="inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-full border-2 border-white/30 hover:bg-white/20 transition-all duration-300"
+                                >
+                                    Pelajari Lebih Lanjut
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Right: Image/Visual -->
+                        <div class="hidden lg:block">
+                            <div class="relative">
+                                <div class="absolute -inset-4 bg-amber-400/20 rounded-3xl blur-2xl"></div>
+                                <img
+                                    src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80"
+                                    alt="Students"
+                                    class="relative rounded-3xl shadow-2xl"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ============================================
+         FOOTER
+         data-cms-section="footer"
+    ============================================ -->
+        <footer id="footer" data-cms-section="footer" class="bg-neutral-900 text-white pt-20 pb-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                    <!-- Column 1: School Identity -->
+                    <div class="space-y-6" data-cms-field="footer_column_1">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-gradient-primary rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"
+                                    />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="text-lg font-bold">SMA AL-MANAR</span>
+                                <span class="block text-xs text-neutral-400">CIBARUSAH</span>
+                            </div>
+                        </div>
+                        <p class="text-neutral-400 text-sm leading-relaxed">
+                            Mewujudkan generasi berbudi pekerti luhur, berbudaya, dan berprestasi melalui pendidikan berkualitas.
+                        </p>
+                        <!-- Social Media -->
+                        <div class="flex space-x-4" data-cms-field="social_links">
+                            <a
+                                href="https://www.facebook.com/smaalmanarofficial"
+                                target="_blank"
+                                class="w-10 h-10 bg-neutral-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors"
+                                aria-label="Facebook"
+                            >
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                                    />
+                                </svg>
+                            </a>
+                            <a
+                                href="https://www.instagram.com/sma_almanar_official/"
+                                target="_blank"
+                                class="w-10 h-10 bg-neutral-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors"
+                                aria-label="Instagram"
+                            >
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                                    />
+                                </svg>
+                            </a>
+                            <a
+                                href="https://wa.me/6285777492929"
+                                target="_blank"
+                                class="w-10 h-10 bg-neutral-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors"
+                                aria-label="WhatsApp"
+                            >
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                                    />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Quick Links -->
+                    <div class="space-y-6" data-cms-field="footer_column_2">
+                        <h3 class="text-lg font-semibold">Tautan Cepat</h3>
+                        <ul class="space-y-3">
+                            <li><a href="#about" class="text-neutral-400 hover:text-white transition-colors">Tentang Kami</a></li>
+                            <li><a href="#programs" class="text-neutral-400 hover:text-white transition-colors">Program Akademik</a></li>
+                            <li><a href="#facilities" class="text-neutral-400 hover:text-white transition-colors">Fasilitas</a></li>
+                            <li><a href="#activities" class="text-neutral-400 hover:text-white transition-colors">Kegiatan</a></li>
+                            <li>
+                                <a
+                                    href="https://pembelajaran.smaalmanarcibarusah.sch.id/"
+                                    target="_blank"
+                                    class="text-neutral-400 hover:text-white transition-colors"
+                                    >E-Learning</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Admissions -->
+                    <div class="space-y-6" data-cms-field="footer_column_3">
+                        <h3 class="text-lg font-semibold">Penerimaan</h3>
+                        <ul class="space-y-3">
+                            <li><a href="#cta" class="text-neutral-400 hover:text-white transition-colors">Info PPDB</a></li>
+                            <li><a href="#cta" class="text-neutral-400 hover:text-white transition-colors">Syarat Pendaftaran</a></li>
+                            <li><a href="#cta" class="text-neutral-400 hover:text-white transition-colors">Jadwal Pendaftaran</a></li>
+                            <li><a href="#cta" class="text-neutral-400 hover:text-white transition-colors">Hubungi Kami</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: Contact Info -->
+                    <div class="space-y-6" data-cms-field="footer_column_4">
+                        <h3 class="text-lg font-semibold">Kontak Kami</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-primary mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        fill-rule="evenodd"
+                                        d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                                        clip-rule="evenodd"
+                                    />
+                                </svg>
+                                <span class="text-neutral-400 text-sm">Jl Raya Cibarusah NO 10, Kab. Bekasi 17340</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+                                    />
+                                </svg>
+                                <a href="tel:085777492929" class="text-neutral-400 hover:text-white transition-colors text-sm">085777492929</a>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                                </svg>
+                                <a href="mailto:info@smaalmanarcibarusah.sch.id" class="text-neutral-400 hover:text-white transition-colors text-sm"
+                                    >info@smaalmanarcibarusah.sch.id</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Footer Bottom -->
+                <div class="pt-8 border-t border-neutral-800">
+                    <div class="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
+                        <p class="text-neutral-500 text-sm" data-cms-field="copyright">© 2025 SMA AL-MANAR CIBARUSAH. All rights reserved.</p>
+                        <div class="flex space-x-6 text-sm">
+                            <a href="#" class="text-neutral-500 hover:text-white transition-colors">Privacy Policy</a>
+                            <a href="#" class="text-neutral-500 hover:text-white transition-colors">Terms of Use</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- JavaScript -->
+        <script src="js/main.js"></script>
+    </body>
+</html>
